@@ -13,7 +13,7 @@ Our current data efforts for the MA clean slate project are towards answering th
 
 CrimeSOLV is crime data from police agencies in Massachusetts which report data to the Crime Reporting Unit in the format of the "National Incident Based Reporting System." The majority of police agencies now use this way of reporting their crime data. However, this is an incomplete data source (does not include all cities and towns, e.g. Boston) and cannot be considered state official statistics.
 
-We can still run a preliminary [analysis](https://github.com/sheldonchan/clean_slate/blob/master/notebooks/Arrest%20crime%20statistics.ipynb) of this data.
+We can still run a preliminary [analysis](https://github.com/codeforboston/clean-slate/blob/master/analyses/data-expungement/%5BEDA%5D%20CrimeSolv%20arrest%20crime%20statistics.ipynb) of this data.
 
 ### [FBI NIBRS Data](https://crime-data-explorer.fr.cloud.gov/downloads-and-docs)
 
@@ -25,7 +25,7 @@ Incident-based data by state, summary data with estimates, and data on specific 
 
 Can we use another state as a proxy for estimating the answers to the questions we are interested? If so, which state can we use? 
 
-In order to answer this question, we look at FBI crime statistics to compare the crime rates for relevant categories and create a distance metric between each state and Massachusetts. Based on this [analysis](https://github.com/sheldonchan/clean_slate/blob/master/notebooks/State%20proxy%20comparison.ipynb), Pennsylvania offers the closest match in terms of similarities in crime rates. 
+In order to answer this question, we look at FBI crime statistics to compare the crime rates for relevant categories and create a distance metric between each state and Massachusetts. Based on this [analysis](https://github.com/codeforboston/clean-slate/blob/master/analyses/data-expungement/%5BAnalysis%5D%20State%20proxy%20comparison.ipynb), Pennsylvania offers the closest match in terms of similarities in crime rates. 
 
 The PA data can be found [here](https://ujsportal.pacourts.us/DocketSheets/CP.aspx) is actually charges and conviction data; so, this will not quite an apples to apples comparison to arrest data. 
 
@@ -54,7 +54,7 @@ The above datasets are limiting in our estimates due to the following questions 
 * Pennsylvania data - parse summary (files that are of the form MJ-*-summary.pdf) PDF files to extract the following structured data: Name, DOB, Aliases, Location, Docket #, Status (Open or Closed), Disp Event Date, Last Action Date, Statute, Grade, Description, Disposition, OTN (offense tracking #), Last Action, Processing status, Race, Gender
 * Determine if we have enough PA data to draw meaningful insights. Perform an exploratory data analysis of the parsed PA data and determine whether the rates of crime are at the same rate as those reported at the summary level by the FBI; since, the basis of using PA data as a proxy for MA data is that the two states have comparable rates of crime per capita. If they are not, can we downsample such that they are representative? Do we have similar rates under 21 as Massachusetts? How do we determine whether someone only had one conviction if the summary files are cumulative? Look at the dataset as of now and work backwards?
 * How do we find data for jurisdictions like Boston/Lawrence that are excluded from the CrimeSolv and FBI NIBRS data? For Boston (and BPS, state and MBTA police) we can get incident level data direct from the agency. (ask Sana)
-* Combine FBI NIBRS dataset above with incident data collected for Boston, MBTA etc and run a similar analysis to [here](https://github.com/sheldonchan/clean_slate/blob/master/notebooks/Arrest%20crime%20statistics.ipynb).
+* Combine FBI NIBRS dataset above with incident data collected for Boston, MBTA etc and run a similar analysis to [here](https://github.com/codeforboston/clean-slate/blob/master/analyses/data-expungement/%5BAnalysis%5D%20State%20proxy%20comparison.ipynb).
 * Once the above research topics are marked by number of individuals impacted, focus on all those impacting > 10k. 
 
 ## Active Tasks
