@@ -60,12 +60,8 @@ The above datasets are limiting in our estimates due to the following questions 
 ## Active Tasks
 * Document NDOCH code and check them into Github repo
 * Summarize NDOCH assumptions and takeaways and identify areas where assumptions are weak and need further analysis. 
-Recording NDoCH Takeaways
-Get notebooks into GitHub
-Document assumptions made during analysis
-Translate assumptions to action items
-Action items for tonight:
-Fill in the Expungeable, Penalty Type, untruncated crime name columns in [policy-cjj](https://www.google.com/url?q=https://www.google.com/url?q%3Dhttps://docs.google.com/spreadsheets/d/1htKhxWtl3Rhhd2qnqqDHiN0qfJ64iUjU0Y6XNkNG8O8/edit?usp%253Dsharing%26amp;sa%3DD%26amp;ust%3D1570582217061000&sa=D&ust=1570582217097000&usg=AFQjCNFxgCcfSVsAsoCT6-aXcIH3ImoYlg) spreadsheet based on values in [master crime list](https://www.google.com/url?q=https://www.google.com/url?q%3Dhttps://www.dropbox.com/s/a63nbrf9r2pqwj2/Master%252520Crime%252520List%252520offense%252520with%252520Expunge%252520categories.xlsx?dl%253D0%26amp;sa%3DD%26amp;ust%3D1570582217061000&sa=D&ust=1570582217098000&usg=AFQjCNGo6LsVXtJ_r49AzRTEjMaFg2Ptxg).
-Is there an identifier in NIBRS for individuals?
-Get instance-level data for MA that includes Boston, Lawrence, and other jurisdictions that are not included in NIBRS dataset.
-Address other items under research topics, open tasks, etc. above
+* Translate assumptions to action items
+* Fill in the Expungeable, Penalty Type, untruncated crime name columns in [policy-cjj](https://www.google.com/url?q=https://www.google.com/url?q%3Dhttps://docs.google.com/spreadsheets/d/1htKhxWtl3Rhhd2qnqqDHiN0qfJ64iUjU0Y6XNkNG8O8/edit?usp%253Dsharing%26amp;sa%3DD%26amp;ust%3D1570582217061000&sa=D&ust=1570582217097000&usg=AFQjCNFxgCcfSVsAsoCT6-aXcIH3ImoYlg) spreadsheet based on values in [master crime list](https://www.google.com/url?q=https://www.google.com/url?q%3Dhttps://www.dropbox.com/s/a63nbrf9r2pqwj2/Master%252520Crime%252520List%252520offense%252520with%252520Expunge%252520categories.xlsx?dl%253D0%26amp;sa%3DD%26amp;ust%3D1570582217061000&sa=D&ust=1570582217098000&usg=AFQjCNGo6LsVXtJ_r49AzRTEjMaFg2Ptxg).
+* Investigate whether there is an identifier in NIBRS for individuals?
+* Get instance-level data for MA that includes Boston, Lawrence, and other jurisdictions that are not included in NIBRS dataset.
+* Address other items under research topics, open tasks, etc. above
