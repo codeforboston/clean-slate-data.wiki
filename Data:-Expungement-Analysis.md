@@ -62,15 +62,15 @@ The above datasets are limiting in our estimates due to the following questions 
 * Summarize NDOCH assumptions and takeaways and identify areas where assumptions are weak and need further analysis. 
 
 Assumptions - NIBRS
-** Only 2018
-** Doesn’t cover all jurisdictions but included Boston + Lawrence
-** Historical data is missing Boston / Lawrence
+1. Only 2018
+2. Doesn’t cover all jurisdictions but included Boston + Lawrence
+3. Historical data is missing Boston / Lawrence
 
 Assumptions - PA Data
-** Only 2018
-** The data used is a random sampling of the entire data set. Unclear whether it has the same crime rates as disclosed by the FBI
-** Only Court of Common Pleas — is that a problem?
-** Crude mapping of PA crimes to MA expungeable list
+1. Only 2018
+2. The data used is a random sampling of the entire data set. Unclear whether it has the same crime rates as disclosed by the FBI
+3. Only Court of Common Pleas — is that a problem?
+4. Crude mapping of PA crimes to MA expungeable list
 
 
 * Translate assumptions to action items
