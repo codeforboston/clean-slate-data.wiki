@@ -51,30 +51,5 @@ The above datasets are limiting in our estimates due to the following questions 
 * % mistrial / dropped charges / plea deal
 
 ## Open Tasks
-* Pennsylvania data - parse summary (files that are of the form MJ-*-summary.pdf) PDF files to extract the following structured data: Name, DOB, Aliases, Location, Docket #, Status (Open or Closed), Disp Event Date, Last Action Date, Statute, Grade, Description, Disposition, OTN (offense tracking #), Last Action, Processing status, Race, Gender
-* Determine if we have enough PA data to draw meaningful insights. Perform an exploratory data analysis of the parsed PA data and determine whether the rates of crime are at the same rate as those reported at the summary level by the FBI; since, the basis of using PA data as a proxy for MA data is that the two states have comparable rates of crime per capita. If they are not, can we downsample such that they are representative? Do we have similar rates under 21 as Massachusetts? How do we determine whether someone only had one conviction if the summary files are cumulative? Look at the dataset as of now and work backwards?
-* How do we find data for jurisdictions like Boston/Lawrence that are excluded from the CrimeSolv and FBI NIBRS data? For Boston (and BPS, state and MBTA police) we can get incident level data direct from the agency. (ask Sana)
-* Combine FBI NIBRS dataset above with incident data collected for Boston, MBTA etc and run a similar analysis to [here](https://github.com/codeforboston/clean-slate/blob/master/analyses/data-expungement/%5BAnalysis%5D%20State%20proxy%20comparison.ipynb).
-* Once the above research topics are marked by number of individuals impacted, focus on all those impacting > 10k. 
 
-## Active Tasks
-* Document NDOCH code and check them into Github repo
-* Summarize NDOCH assumptions and takeaways and identify areas where assumptions are weak and need further analysis. 
-
-Assumptions - NIBRS
-1. Only 2018
-2. Doesn’t cover all jurisdictions but included Boston + Lawrence
-3. Historical data is missing Boston / Lawrence
-
-Assumptions - PA Data
-1. Only 2018
-2. The data used is a random sampling of the entire data set. Unclear whether it has the same crime rates as disclosed by the FBI
-3. Only Court of Common Pleas — is that a problem?
-4. Crude mapping of PA crimes to MA expungeable list
-
-
-* Translate assumptions to action items
-* Fill in the Expungeable, Penalty Type, untruncated crime name columns in [policy-cjj](https://www.google.com/url?q=https://www.google.com/url?q%3Dhttps://docs.google.com/spreadsheets/d/1htKhxWtl3Rhhd2qnqqDHiN0qfJ64iUjU0Y6XNkNG8O8/edit?usp%253Dsharing%26amp;sa%3DD%26amp;ust%3D1570582217061000&sa=D&ust=1570582217097000&usg=AFQjCNFxgCcfSVsAsoCT6-aXcIH3ImoYlg) spreadsheet based on values in [master crime list](https://www.google.com/url?q=https://www.google.com/url?q%3Dhttps://www.dropbox.com/s/a63nbrf9r2pqwj2/Master%252520Crime%252520List%252520offense%252520with%252520Expunge%252520categories.xlsx?dl%253D0%26amp;sa%3DD%26amp;ust%3D1570582217061000&sa=D&ust=1570582217098000&usg=AFQjCNGo6LsVXtJ_r49AzRTEjMaFg2Ptxg).
-* Investigate whether there is an identifier in NIBRS for individuals?
-* Get instance-level data for MA that includes Boston, Lawrence, and other jurisdictions that are not included in NIBRS dataset.
-* Address other items under research topics, open tasks, etc. above
+All open tasks have been migrated to [our issues page!](https://github.com/codeforboston/clean-slate/issues). Check there for an up-to-date view of current priorities.
