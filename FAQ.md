@@ -1,0 +1,8 @@
+# Frequently Asked Questions
+
+## Glossary: Acronyms and other terms
+
+* CfJJ/CJJ: [Citizens for Juvenile Justice](https://www.cfjj.org/), our main partner for this project
+* Expungement: The erasing of a legal record so that it no longer exists. While other sources -- like news reports -- might still exist, there is no longer any legal record to support those sources.
+* GBLS: Greater Boston Legal Services, who provide assistance to many people attempting to navigate sealing or expunging their records
+* Sealing: A process that prevents legal records from being accessed outside of legal proceedings. While the record still exists, a person whose record has been sealed can truthfully tell employers and landlords that they do not have a criminal record, and the record itself cannot be obtained. As with expungement, non-legal sources such as news reports may still publicly include details of a sealed record.
