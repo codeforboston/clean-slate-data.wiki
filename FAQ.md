@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+This project can be pretty sprawling at times, including its fair share of jargon and complicated interactions. We've attempted to explain some of the most commonly confusing pieces here -- feel free to add an issue if you need anything else explained!
+
 ## Glossary: Acronyms and other terms
 
 * CfJJ (sometimes typoed as CJJ): [Citizens for Juvenile Justice](https://www.cfjj.org/), our main partner for this project
