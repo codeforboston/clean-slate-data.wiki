@@ -1,7 +1,5 @@
 Welcome to the Clean Slate project data branch GitHub repository! If you haven't heard of us before, check out our [project overview here](https://docs.google.com/document/d/1RgdgMR6-YVQt7zPbDtKI090_BOEG14Y2LO-jClBC1Kk/edit?usp=sharing), and [other project documentation here](https://drive.google.com/drive/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M). 
 
-This repository contains scripts and tools used by the data branch of the project to discover how many people might be helped by potential changes to the MA laws concerning sealing and expungement of juvenile criminal records. We're currently working to restructure this repository to be better documented and more easily understood -- excuse us while we refresh! 
-
 # What We're Doing
 
 Each year, thousands of Massachusetts children and teenagers become involved with the criminal justice system. In Massachusetts, children between the ages of 12 and 18 may be arrested, charged in court, removed from their homes, and confined in secure, locked facilities. Once released, these children may not be able to secure employment or housing due to their criminal records -- even if they were never convicted in the first place.
