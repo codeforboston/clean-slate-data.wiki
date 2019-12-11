@@ -1,4 +1,4 @@
-The CfB Clean Slate project uses Git and GitHub to share code and collaborate with other team members. Due to limitations in the DocAssemble framework used to create the apps dedicated to creating forms for record sealing or expungement, code for our apps must live in separate repositories, currently located [here](https://github.com/knod/docassemble-juvenilesealing). This repository instead contains code and data associated with the data science branch of the project.
+The CfB Clean Slate project uses Git and GitHub to share code and collaborate with other team members. This repository instead contains code and data associated with the data science branch of the project. Due to limitations in the DocAssemble framework used to create the apps dedicated to creating forms for record sealing or expungement, code for our apps must live in [separate repositories](https://github.com/knod/docassemble-juvenilesealing).
 
 ## Repository Norms
 
@@ -26,7 +26,7 @@ We have [decided](https://docs.google.com/document/d/1VQoCXcJNyfSx7eEVI7U4VrxPHA
     * This folder will contain subfolders for each data scraper we’ve used in this project, including those which will be 
       folded in from other repos
 * **utils** (for code snippets and functions shared between scripts)
-* docs (for project-level documentation; documentation of code should be inside the script or the readme of the folder the script is in)
+* **docs** (for project-level documentation; documentation of code should be inside the script or the readme of the folder the script is in)
     * **external_info** (for documentation gathered from external sources, including PDFs from advocacy groups and government agencies and links to relevant sources)
 
 https://github.com/CLSPhila/DocketScraperAPI
