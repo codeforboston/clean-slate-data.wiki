@@ -52,4 +52,4 @@ The above datasets are limiting in our estimates due to the following questions 
 
 ## Open Tasks
 
-All open tasks have been migrated to [our issues page!](https://github.com/codeforboston/clean-slate/issues). Check there for an up-to-date view of current priorities.
+All open tasks have been migrated to [Data Branch Issue Tracking Project](https://github.com/codeforboston/clean-slate/projects/1). Check there for an up-to-date view of current priorities.
