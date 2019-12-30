@@ -40,15 +40,15 @@ Initial [analysis](https://github.com/bffcorianne/cfb_cleanslate_macrime/blob/ma
 
 The above datasets are limiting in our estimates due to the following questions that we may not have explicit data for. However, we maybe able to apply some simple overlays on the numbers we get above to arrive at a more precise estimate. The following are sorted in a manner to prioritize items that have a higher impact to the overall counts: 
 
-* Marijuana related arrests
-* Number of crimes committed concurrently / number of people who have uniquely committed a crime
-* Dropped charges 
-* % of people are actually convicted for different types of crimes
-* Motor vehicle offense
-* Percentage of crimes within categories where some crimes are expungable and some are not
-* How long does it take from arrest to conviction
-* Crimes now legal ex. marijuana
-* % mistrial / dropped charges / plea deal
+- How many marijuana related arrests were there that are now expungeable?
+- What are the number or percentage of crimes committed concurrently / number of people who have uniquely committed a crime?
+- What percent of arrests result in dropped charges?
+- What are the actual conviction rates for different types of arrests? charges?
+- What percent of crimes involve a motor vehicle offense?
+- What percentage of crimes within FBI NIBRS categories contain crimes that are expungeable and some that are not?
+- How long does it take from arrest to conviction?
+- How many of the arrests/charges/convictions were for crimes that are now legal excluding marijuana?
+- What percent of arrests/charges result in mistrial / dropped charges / plea deal?
 
 ## Open Tasks
 
