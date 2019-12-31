@@ -2,6 +2,8 @@
 
 This project can be pretty sprawling at times, including its fair share of jargon and complicated interactions. We've attempted to explain some of the most commonly confusing pieces here -- feel free to add an issue if you need anything else explained!
 
+You are encouraged to add any questions yo have to our [Onboarding Questions](https://docs.google.com/document/d/1WJGJijM3Fts1RtnKGQSn0tZ82TL4nqU9VRAhhkXyi4Q/edit?usp=sharing) document.
+
 ## Glossary: Acronyms and other terms
 
 |Term|Explanation|
