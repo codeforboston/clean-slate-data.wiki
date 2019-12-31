@@ -6,11 +6,17 @@ Each year, thousands of Massachusetts children and teenagers become involved wit
 
 People may be able to clear their records under [MA G.L. c.276, § 100E-100U](https://malegislature.gov/Laws/SessionLaws/Acts/2018/Chapter69), a 239-part law passed in 2018 allowing sealing or expungement of certain criminal records that occurred before a person's 21st birthday. But the law is extremely complicated, with hundreds of criteria that may disqualify an individual. As such, very few people have been able to improve their prospects through the law.
 
-# What We're Doing
+# What We're Doing 
 
-We're working on developing applications to help people navigate the extremely complicated process of sealing or expunging their records, helping make the 45,000-word law more understandable to those needing to navigate it. We're also looking to help advocates push for further reforms, gathering data on how removing specific barriers to sealing and expungement might let more people move on from events in their childhood.
+### Data Work: Change the system.
+We're looking to help provide advocates with information to share with legislators, policymakers, and other community members. We are gathering and using data to identify how many people are currently eligible to have their records sealed or expunged, and how changes to the law would impact eligibility across Massachusetts.
 
-This repository (and wiki) primarily deal with that second task -- gathering and using data to get insights into how changes to the law would impact eligibility across Massachusetts. For more information on the application side of things, check out our [other project documentation here](https://drive.google.com/drive/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M).
+This repository (and wiki) primarily deal with our data work.
+
+### App Work: Change people's lives.
+We're also working on developing applications to help people navigate the extremely complicated process of sealing or expunging their records, helping make the 45,000-word law more understandable to those needing to navigate it.
+
+For more information on the application side of things, check out our [other project documentation here](https://drive.google.com/drive/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M).
 
 # Who We Are
 We are [Code for Boston](https://github.com/codeforboston), a group of civic hackers dedicated to improving civic life and social good in Greater Boston. Check out our other projects on GitHub or find out more about us on [our website](https://www.codeforboston.org/). For this project, we've partnered with [Citizens for Juvenile Justice](https://www.cfjj.org/) (CfJJ) as our primary stakeholder.
