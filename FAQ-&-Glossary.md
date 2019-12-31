@@ -8,6 +8,7 @@ You are encouraged to add any questions yo have to our [Onboarding Questions](ht
 
 |Term|Explanation|
 |---|---|
+|**CfB**|Abbreviation for [Code for Boston](https://www.codeforboston.org/).|
 |**CfJJ** (sometimes typoed as CJJ)|[Citizens for Juvenile Justice](https://www.cfjj.org/), our main partner for this project.|
 |**Expungement**|The erasing of a legal record so that it no longer exists. While other sources -- like news reports -- might still exist, there is no longer any legal record to support those sources.|
 |**GBLS**|Greater Boston Legal Services, who provide assistance to many people attempting to navigate sealing or expunging their records.|
