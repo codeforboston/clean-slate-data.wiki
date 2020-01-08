@@ -18,17 +18,10 @@ We're also working on developing applications to help people navigate the extrem
 
 For more information on the application side of things, check out our [other project documentation here](https://drive.google.com/drive/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M).
 
+[Our form for sealing juvenile criminal records lives here.](https://github.com/knod/docassemble-juvenilesealing)
+
 # Who We Are
 We are [Code for Boston](https://github.com/codeforboston), a group of civic hackers dedicated to improving civic life and social good in Greater Boston. Check out our other projects on GitHub or find out more about us on [our website](https://www.codeforboston.org/). For this project, we've partnered with [Citizens for Juvenile Justice](https://www.cfjj.org/) (CfJJ) as our primary stakeholder.
 
 # What to Read Next
 Find out more about [the data side of the project](https://github.com/codeforboston/clean-slate/wiki/Data:-Expungement-Analysis) or check out our [FAQ](https://github.com/codeforboston/clean-slate/wiki/FAQ)!
-
-# Our Other Resources
-
-* [Our form for sealing juvenile criminal records lives here.](https://github.com/knod/docassemble-juvenilesealing)
-* Other states have similar projects in motion at these links:
-    * Illinois: http://www.expunge.io/
-    * Louisiana: https://lasc.libguides.com/c.php?g=464003&p=3238887
-    * California: http://sealitca.org/ ; https://info.codeforamerica.org/clear-my-record-toolkit
-    * New Jersey: https://www.lsnjlaw.org/Pages/Expunge.aspx
