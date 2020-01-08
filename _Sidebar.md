@@ -1,5 +1,5 @@
 * [Home](./)
-* [How We Do Thinkgs](./How-We-Do-Things)
+* [How We Do Things](./How-We-Do-Things)
 * [FAQ & Glossary](./FAQ-&-Glossary)
 * [What it means to have a criminal record in Massachusetts](./What-it-Means-to-Have-a-Criminal-Record-in-Massachusetts)
 * Data Work
