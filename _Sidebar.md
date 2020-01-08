@@ -7,3 +7,4 @@
   * [GitHub Contributions](./Git-and-the-Clean-Slate-Project)
 * App Work
   * [Users: Partners](./Users:-Partners)
+* [Additional Resources](./Additional-Resources)
