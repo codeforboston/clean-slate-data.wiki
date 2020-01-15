@@ -4,5 +4,5 @@
 1. Read most recent [Meeting Notes](https://docs.google.com/document/d/1IO5jSy1LLztFGMftnRVAri9TXHom68n1H5aoDZfj9l4/edit#heading=h.26w7v9nr7tj4) to get up-to-date
 1. Save link to [Clean Slate Google Drive folder](https://drive.google.com/drive/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M) (pinned in slack channel) for future reference  
 1. Read about our [voting system](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit?usp=sharing) - a cheat sheet is pinned to our Slack Channel 
-1. If interested in Data Team, read their documentation
+1. If interested in Data Team, read the [Data Work](./Data-Work) section of this Wiki
 1. If interested in App Team, read over docs in their [Web App (Petition Form) Folder](https://drive.google.com/drive/folders/1BGsqYmQk7zmEF9bCvvUuwNC_AtX3t6lJ)
