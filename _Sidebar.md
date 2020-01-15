@@ -7,6 +7,6 @@
   * [The Big Picture](./Data:-The-Big-Picture) 
   * [Expungement Analysis](./Data:-Expungement-Analysis)
   * [GitHub Contributions](./Git-and-the-Clean-Slate-Project)
-* App Work
+* [App Work](./App-Work)
   * [Users: Partners](./Users:-Partners)
   * [Additional Resources](./Additional-Resources)
