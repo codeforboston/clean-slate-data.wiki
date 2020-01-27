@@ -1,4 +1,4 @@
-Welcome to the Clean Slate project data branch GitHub repository! If you haven't heard of us before, check out our [project overview here](https://docs.google.com/document/d/1RgdgMR6-YVQt7zPbDtKI090_BOEG14Y2LO-jClBC1Kk/edit?usp=sharing), and [other project documentation here](https://drive.google.com/drive/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M). 
+Welcome to the Clean Slate project data branch GitHub repository! If you haven't heard of us before, check out our [project overview here](https://docs.google.com/document/d/1RgdgMR6-YVQt7zPbDtKI090_BOEG14Y2LO-jClBC1Kk/edit?usp=sharing)<!--This needs permission to be seen-->, and [other project documentation here](https://drive.google.com/drive/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M). 
 
 # What's Wrong
 
