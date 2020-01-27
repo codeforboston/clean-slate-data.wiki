@@ -14,7 +14,7 @@ We're looking to help provide advocates with information to share with legislato
 This repository (and wiki) primarily deal with our data work.
 
 ### App Work: Change people's lives.
-We're also working on developing applications to help people navigate the extremely complicated process of sealing or expunging their records, helping make the 45,000-word law more understandable to those needing to navigate it.
+We're also working on developing applications to help people navigate the extremely complicated process of sealing or expunging (which are two different things) their records, helping make the 45,000-word law more understandable to those needing to navigate it.
 
 For more information on the application side of things, check out our [other project documentation here](https://drive.google.com/drive/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M).
 
