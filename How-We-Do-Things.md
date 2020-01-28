@@ -5,6 +5,7 @@
 
 ## Other Decisions
 _Some not yet implemented_
+
 |Decision|Passed|
 |:---|---|
 |We centralize onboarding and introductory materials on the GitHub WIki.|1/7/20|
