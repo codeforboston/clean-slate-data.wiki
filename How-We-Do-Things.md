@@ -4,6 +4,7 @@
 |We have a [shared doc](https://docs.google.com/document/d/1WJGJijM3Fts1RtnKGQSn0tZ82TL4nqU9VRAhhkXyi4Q/edit) where people can add questions as they are onboarding. Questions are answered in the doc, then cleared once a month and moved to [FAQ](https://github.com/codeforboston/clean-slate/wiki/FAQ-&-Glossary) or other onboarding documents.|12/10/19|
 
 ## Other Decisions
+_Some not yet implemented_
 |Decision|Passed|
 |:---|---|
 |We centralize onboarding and introductory materials on the GitHub WIki.|1/7/20|
