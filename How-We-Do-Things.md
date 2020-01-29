@@ -11,3 +11,4 @@ _Some not yet implemented_
 |We centralize onboarding and introductory materials on the GitHub WIki.|1/7/20|
 |We consolidate “Other Resources” into one place on the Wiki.|1/7/20|
 |We keep a record of all decisions made on the Wiki.|1/7/20|
+|We have a Slack channel for automatic updates on GitHub issues and commits |1/14/20|
