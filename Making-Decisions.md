@@ -1,6 +1,6 @@
 _**This doc is for:** Folks needing a quick reminder of how to vote to make group decisions._
 
-## Summary
+---
 
 As a group, we agreed to our own flavor of [fist-to-five decision making practices](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit?usp=sharing). That document has the details.
 
