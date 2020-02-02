@@ -1,6 +1,10 @@
 <!-- Don't know how to make this into an actual check-able checklist -->
 _**This doc is for:** Whoever is going to run a meeting._
 
+# tl;dr
+
+It takes more effort to write a short version. Let's cross our fingers really hard and hope to make it happen.
+
 # Before Announcements
 
 1. **Dibs:** Someone puts their stuff in a room as a placeholder for the group.
