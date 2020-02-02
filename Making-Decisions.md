@@ -1,0 +1,17 @@
+_**This doc is for:** Folks needing a quick reminder of how to vote to make group decisions._
+
+## Summary
+
+As a group, we agreed to our own flavor of [fist-to-five decision making practices](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit?usp=sharing). That document has the details.
+
+Our 'fist-to-five' helps us understand if we need a deeper conversation and to help us focus that conversation. To participate, you hold up a hand showing some number of fingers:
+
+|Number of Fingers|What it means|
+|:---|---|
+|5 fingers|I support the proposal and am willing to be one of the leaders.|
+|4 fingers|I support the proposal and will help implement it.|
+|3 fingers|I’m not in total agreement but am willing to go forward without further discussion.|
+|2 fingers|I still would like to discuss some minor issues.|
+|1 fingers|I still need to discuss certain issues and suggest changes to be made.|
+|A fist|I have a fundamental disagreement with the core of the proposal.|
+|Hands clasped|I will not help implement this idea but don’t want to stop the group. (This could be due to disagreement or lack of time or energy.)|
