@@ -39,11 +39,12 @@ It takes more effort to write a short version. Let's cross our fingers really ha
 
 1. Split into teams.
 1. **Member bandwidth:** Check in with members to see how much time they'll have in the coming week.
+1. **2nd-week attendees:** Someone step aside and on-board 2nd-week attendees more thoroughly individually or in small groups (design separate from code). Check on questionnaires and document new questions (link to document to be added).
 1. **Rinse and repeat:** Each team repeats that ['Business'](#business) part of the agenda process for themselves.
 1. **On-boarding:** In a distant land, the first part of on-boarding happens.
    1. Figure out their interests, talking about what they might be able to get out of the project.
    1. Figure out who's for the data team and who's for the app team.
-   1. Get them on our tech.
+   1. Get them on our tech (Slack and github). (Add links for tutorials.)
    1. Let them know the project is pretty deep in. They may mostly be working with on-boarding material and observing today.
    1. Hook them up with the important links. (Entry point and fist-to-five?)
    1. There will be a link to proper on-boarding details in the future.
