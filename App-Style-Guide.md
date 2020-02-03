@@ -5,7 +5,7 @@ To-Be-Determined.
 
 Feel free to edit as we go!
 
- [   DRAFT no. 1  ]
+ [  This is a 1st DRAFT  ]
 
 GBLS’s STYLE/BRAND GUIDELINES
 
