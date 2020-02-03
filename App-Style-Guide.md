@@ -12,7 +12,7 @@ GBLS’s STYLE/BRAND GUIDELINES
 GBLS, is one of the non-profits in Boston offering affordable legal services to individuals of the Commonwealth of Massachusetts, and these always up-to-date style guides provide the organizations brand position to anyone (Designer/Developer collaborating on digital product creation) working with our organization for the first or hundredth time.
 
 
-GBLS STANDS FOR:
+These are the experiences we want our users to have:
 
 Validation
 Reassurance
