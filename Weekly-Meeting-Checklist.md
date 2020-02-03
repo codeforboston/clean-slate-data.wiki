@@ -17,7 +17,7 @@ It takes more effort to write a short version. Let's cross our fingers really ha
 1. **Start notes:** Assign someone to take [meeting notes](https://docs.google.com/document/d/1IO5jSy1LLztFGMftnRVAri9TXHom68n1H5aoDZfj9l4/edit?usp=sharing) (these ones for the whole group) and update tasks if needed. (Same person for tasks, or different person?)
 1. **Roles needed:** On the board, write what new member we'll ask for.
 1. **Orientation assignments:** Figure out who will be speaking at orientation and who will be on-boarding new folks. A person can do both roles if they want. Decide on who will come along to see how it's done. These shoudl be different people each week if at all possible.
-1. **Status report:** Go around the room really quickly:
+1. **Status report:** Go around the room really quickly. For everyone who didn't post their updates and blockers on the Slack thread:
    1. Sum up what got done at the last meeting and during the past week.
    1. Describe if something's stopping you from getting work done.
 1. **List agenda:** Write agenda items on the board.
