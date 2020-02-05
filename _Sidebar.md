@@ -8,5 +8,5 @@
   * [Expungement Analysis](./Data:-Expungement-Analysis)
   * [GitHub Contributions](./Git-and-the-Clean-Slate-Project)
 * [App Team](./App-Team)
-  * [Users: Partners](./Users:-Partners)
-  * [Additional Resources](./Additional-Resources)
+  * [Information Architecture And Design](https://docs.google.com/document/d/1wVtU8_5AhobAqeinZsTjypjIgPVyT5jj5wYX0zCndyo/edit?usp=sharing)
+  * [Coders/Technologists](https://docs.google.com/document/d/1SLvkJLDC-_tzRrssSBarYc_Vnz0FEIiMF1XjrVXxp1M/edit?usp=sharing)
