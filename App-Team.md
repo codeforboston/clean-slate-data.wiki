@@ -1,6 +1,4 @@
-# Welcome to the App Team!
-
-Thank you for joining us. We're still working on this page, so this is what we have so far.
+Welcome to the App Team and thank you for joining us! We're still working on this page, so this is what we have so far.
 
 # Getting Started
 
