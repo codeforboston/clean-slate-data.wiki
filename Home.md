@@ -16,9 +16,9 @@ This repository (and wiki) primarily deal with our data work.
 ### App Work: Change people's lives.
 We're also working on developing applications to help people navigate the extremely complicated process of sealing or expunging (which are two different things) their records, helping make the 45,000-word law more understandable to those needing to navigate it.
 
-For more information on the application side of things, check out our [other project documentation here](https://drive.google.com/drive/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M).
+For more information on the application side of things, see [how to get started](https://github.com/codeforboston/clean-slate/wiki/App-Team).
 
-[Our form for sealing juvenile criminal records lives here.](https://github.com/knod/docassemble-juvenilesealing)
+[The code for our juvenile sealing petition (form) lives here.](https://github.com/knod/docassemble-juvenilesealing)
 
 # Who We Are
 We are [Code for Boston](https://github.com/codeforboston), a group of civic hackers dedicated to improving civic life and social good in Greater Boston. Check out our other projects on GitHub or find out more about us on [our website](https://www.codeforboston.org/). For this project, we've partnered with [Citizens for Juvenile Justice](https://www.cfjj.org/) (CfJJ) as our primary stakeholder.
