@@ -3,8 +3,8 @@
 1. Read through the rest of this Wiki to get a sense of what we're working on and how we do it
 1. [Write down your questions about our project](https://docs.google.com/document/d/1mPlJSgK3c8mgHmDKKZPr-jpF2gWF_Y8uygG4LSjbJng/)
 1. Read most recent [Meeting Notes](https://docs.google.com/document/d/1IO5jSy1LLztFGMftnRVAri9TXHom68n1H5aoDZfj9l4/edit#heading=h.26w7v9nr7tj4) to get up-to-date
-1. Read about our [voting system](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit?usp=sharing) - a cheat sheet is pinned to our Slack Channel 
+1. Read about our [decision making process](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit?usp=sharing) - a cheat sheet is pinned to our Slack Channel 
 1. If interested in Data Team, read the [Data Work](./Data-Work) section of this Wiki
 1. If interested in App Team
-   1. Read over docs in their [Web App (Petition Form) Folder](https://drive.google.com/drive/folders/1BGsqYmQk7zmEF9bCvvUuwNC_AtX3t6lJ)
+   1. Read about [how to get started with the App team](https://github.com/codeforboston/clean-slate/wiki/App-Team)
    1. If contributing to code, see [Contributing to App Code](https://github.com/codeforboston/clean-slate/wiki/Contributing-to-App-Code)
