@@ -26,4 +26,4 @@ We are [Code for Boston](https://github.com/codeforboston), a group of civic hac
 # What to Read Next
 1. See how to [contribute](https://github.com/codeforboston/clean-slate/wiki/Contributing).
 1. Find out more about [the data side of the project](https://github.com/codeforboston/clean-slate/wiki/Data:-Expungement-Analysis).
-1. Check out our [FAQ](https://github.com/codeforboston/clean-slate/wiki/FAQ)!
+1. Check out our [FAQ](https://github.com/codeforboston/clean-slate/wiki/FAQ-&-Glossary)!
