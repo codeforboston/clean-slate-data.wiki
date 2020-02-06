@@ -1,8 +1,6 @@
 Welcome to the App Team and thank you for joining us! We're still working on this page, so this is what we have so far.
 
-# Getting Started
-
-## Reading material for new members
+# Reading material for new members
 
 This project is deep into development and there's some catching up to do so that we can start working together effectively. The documentation is much less well developed, but there is some that can give you some of the basic information you need to get a handle on things.
 
