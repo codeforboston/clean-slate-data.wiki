@@ -2,6 +2,8 @@
 
 1. [Participating in making group decisions](https://github.com/codeforboston/clean-slate/wiki/Making-Decisions).
 1. [Running a meeting](https://github.com/codeforboston/clean-slate/wiki/Weekly-Meeting-Checklist), a checklist.
+<!-- 1. [See past decisions and current proposals](https://github.com/codeforboston/clean-slate/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Aproposal) -->
+<!-- add above when proposals have been moved over -->
 
 # Some Decisions
 
