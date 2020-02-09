@@ -4,7 +4,10 @@ Welcome to the App Team and thank you for joining us! We're still working on thi
 
 This project is deep into development and there's some catching up to do so that we can start working together effectively. The documentation is much less well developed, but there is some that can give you some of the basic information you need to get a handle on things.
 
-There's stuff to read and a questionnaire afterwards to find out how well our documentation did in getting you up to speed. Read whichever document or documents you think are a good match for what you want to work on:
+There's stuff to read and a questionnaire afterwards to find out how well our documentation did in getting you up to speed. Before taking the questionnaire, read about
+1. [How to participate in making group decisions](https://github.com/codeforboston/clean-slate/wiki/Making-Decisions). We use that for the whole project as well, not just this part.
+
+Before taking the questionnaire, also read whichever document or documents you think are a good match for what you want to work on:
 
 1. [For information architects and UX designers](https://docs.google.com/document/d/1wVtU8_5AhobAqeinZsTjypjIgPVyT5jj5wYX0zCndyo/edit?usp=sharing)
 1. [For coders/techonologists](https://docs.google.com/document/d/1SLvkJLDC-_tzRrssSBarYc_Vnz0FEIiMF1XjrVXxp1M/edit?usp=sharing)
