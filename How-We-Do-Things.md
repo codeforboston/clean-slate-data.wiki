@@ -1,5 +1,6 @@
 # Guides/Checklists
 
+1. [Participating in decisions](https://github.com/codeforboston/clean-slate/wiki/Making-Decisions).
 1. [Running a meeting](https://github.com/codeforboston/clean-slate/wiki/Weekly-Meeting-Checklist), a checklist.
 
 # Some Decisions
