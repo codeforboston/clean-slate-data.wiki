@@ -12,7 +12,7 @@ Before taking the questionnaire, also read whichever document or documents you t
 1. [For information architects and UX designers](https://docs.google.com/document/d/1wVtU8_5AhobAqeinZsTjypjIgPVyT5jj5wYX0zCndyo/edit?usp=sharing)
 1. [For coders/techonologists](https://docs.google.com/document/d/1SLvkJLDC-_tzRrssSBarYc_Vnz0FEIiMF1XjrVXxp1M/edit?usp=sharing)
 
-As far as more documentation goes, we're migrating docs from our [google drive folder](https://drive.google.com/drive/u/0/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M). It's messy in there, but you can dig around a bit if you want. See the 'Web App' folder for the documents that belong to the app team.
+As far as more documentation goes, we're organizing the docs in our [google drive folder](https://drive.google.com/drive/u/0/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M). It's messy right now, but you can dig around a bit if you want. See the 'Web App' folder for the documents that belong to the app team.
 
 <!--
 * [Users: Partners](./Users:-Partners)
