@@ -9,7 +9,8 @@ We start with a **proposal**, which can be created with this [issue template](ht
 ***Creating Proposals on Github***
 - Tag it with the label `Proposal` 
 - Put it in the [Project-wide Issue Tracking board](https://github.com/codeforboston/clean-slate/projects/3#card-32635402) in the "New Agenda/Questions for Next Meeting" column
-- The proposal's title should begin with "PROPOSAL:". 
+- The proposal's title should begin with "PROPOSAL:"
+- Post link to issue to Slack in the appropriate #clean-slate channel (with an end date at least one week away, voting chart, and link to this issue). Pin the post to the channel. 
 
 ***What to do once a Proposal has been decided*** 
 - Add any updates to the "Proposal History" section
@@ -18,6 +19,7 @@ We start with a **proposal**, which can be created with this [issue template](ht
 - Add a `Decision` label
 - Move the issue into the "Done" column
 - Close the issue
+- Unpin the post from the channel
 
 You can look at our [open proposals](https://github.com/codeforboston/clean-slate/labels/proposal) and [decisions](https://github.com/codeforboston/clean-slate/issues?q=label%3Aproposal+is%3Aclosed) to learn more.
 
