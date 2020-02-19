@@ -4,7 +4,22 @@ _**This doc is for:** Folks needing a quick reminder of how to vote to make grou
 
 As a group, we agreed to our own flavor of [fist-to-five decision making practices](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit?usp=sharing). That document has the details.
 
-We start with a **proposal**, which can be created with this [issue template](https://github.com/codeforboston/clean-slate/issues/new?assignees=&labels=proposal&template=proposal-template.md&title=PROPOSAL%3A+Short+description+of+proposal) or can be posed more informally for smaller decisions. You can look at our [open proposals](https://github.com/codeforboston/clean-slate/labels/proposal) and [decisions](https://github.com/codeforboston/clean-slate/issues?q=label%3Aproposal+is%3Aclosed) to learn more.
+We start with a **proposal**, which can be created with this [issue template](https://github.com/codeforboston/clean-slate/issues/new?assignees=&labels=proposal&template=proposal-template.md&title=PROPOSAL%3A+Short+description+of+proposal) or can be posed more informally for smaller decisions. 
+
+***Creating Proposals on Github***
+- Tag it with the label `Proposal` 
+- Put it in the [Project-wide Issue Tracking board](https://github.com/codeforboston/clean-slate/projects/3#card-32635402) in the "New Agenda/Questions for Next Meeting" column
+- The proposal's title should begin with "PROPOSAL:". 
+
+***What to do once a Proposal has been decided*** 
+- Add any updates to the "Proposal History" section
+- Make a comment with the voting results, making sure you record people who voted 5 and have thus agreed to lead the project 
+- Change the proposal's title so it now begins with "DECISION:" instead of "PROPOSAL:"
+- Add a `Decision` label
+- Move the issue into the "Done" column
+- Close the issue
+
+You can look at our [open proposals](https://github.com/codeforboston/clean-slate/labels/proposal) and [decisions](https://github.com/codeforboston/clean-slate/issues?q=label%3Aproposal+is%3Aclosed) to learn more.
 
 Our **fist-to-five** helps us understand if we need a deeper conversation and to help us focus that conversation. To participate, you hold up a hand showing some number of fingers:
 
