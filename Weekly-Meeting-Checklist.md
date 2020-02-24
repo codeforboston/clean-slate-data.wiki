@@ -7,11 +7,11 @@ _**This doc is for:** Whoever is going to run a meeting._
 
 1. 'Reserve' the room with a coat or something.
 1. Hangout remote members.
-1. Activate note taker. ([Meeting notes](https://docs.google.com/document/d/1IO5jSy1LLztFGMftnRVAri9TXHom68n1H5aoDZfj9l4/edit?usp=sharing))
+1. Assign roles:
+   * **Note taker** - ([Meeting notes](https://docs.google.com/document/d/1IO5jSy1LLztFGMftnRVAri9TXHom68n1H5aoDZfj9l4/edit?usp=sharing))
+   * **Orientation and onboarding rep(s)**
+   * **Presenter** - ([Project board](https://github.com/codeforboston/clean-slate/projects/3))
 1. New member roles needed.
-1. Who will do orientation and on-boarding.
-1. Status report for those not listed on Slack.
-1. Agenda list.
 1. (Person(s) leave(s) for orientation and on-boarding).
 
 ## Part to repeat
@@ -45,12 +45,10 @@ The detailed version is below.
 1. **Start notes:** Assign someone to take [meeting notes](https://docs.google.com/document/d/1IO5jSy1LLztFGMftnRVAri9TXHom68n1H5aoDZfj9l4/edit?usp=sharing) (these ones for the whole group) and update tasks if needed. (Same person for tasks, or different person?)
 1. **Roles needed:** On the board, write what new member we'll ask for.
 1. **Orientation assignments:** Figure out who will be speaking at orientation and who will be on-boarding new folks. A person can do both roles if they want. Decide on who will come along to see how it's done. These should be different people each week if at all possible.
-1. **Status report:** Go around the room really quickly. For everyone who didn't post their updates and blockers on the Slack thread:
+1. **Status report:** Go around the room really quickly. For everyone who didn't post their updates and blockers on the project board
    1. Sum up what got done at the last meeting and during the past week.
    1. Describe if something's stopping you from getting work done.
-1. **List agenda:** Write agenda items on the board.
-   1. Don't number them.
-   1. Mark them with 'A' if they're for the app team, 'D' if they're for the data team, or 'g' if they're for the whole group.
+1. **Agenda:** Assign someone to present on a monitor or projector if available. We will go through the Agenda column on the [project board](https://github.com/codeforboston/clean-slate/projects/3)
 1. **Orientation:** At some point the assigned people leave for orientation.
 
 ## Business
