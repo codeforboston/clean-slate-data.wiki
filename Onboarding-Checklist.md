@@ -1,7 +1,5 @@
-**This doc is for:** People onboarding new members after orientation
-
-**How to contact people about this doc:** Post in Slack channel
-
+**This doc is for:** People onboarding new members after orientation<br/>
+**How to contact people about this doc:** Post in Slack channel<br/>
 **What and why:** We rotate the onboarding role because it's a taxing one. This should help those with previous experience use the latest agreed upon information/methodology and help those with no experience run it with minimum pain.
 
 _We will try to answer what we’ve found that works, what dead ends we hit, and why we made the decisions we made. We will try to put answers to the most frequently asked questions at the top._
