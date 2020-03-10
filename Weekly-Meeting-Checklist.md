@@ -9,7 +9,7 @@ _**This doc is for:** Whoever is going to run a meeting._
 1. Hangout remote members.
 1. Assign roles:
    * **Note taker** - ([Meeting notes](https://docs.google.com/document/d/1IO5jSy1LLztFGMftnRVAri9TXHom68n1H5aoDZfj9l4/edit?usp=sharing))
-   * **Orientation and onboarding rep(s)**
+   * **Orientation and onboarding rep(s)** ([onboarding checklist](https://github.com/codeforboston/clean-slate/wiki/Onboarding-Checklist))
    * **Presenter** - ([Project board](https://github.com/codeforboston/clean-slate/projects/3))
 1. New member roles needed.
 1. (Person(s) leave(s) for orientation and on-boarding).
@@ -24,7 +24,7 @@ _**This doc is for:** Whoever is going to run a meeting._
 1. Check member bandwidth
 1. Peel off 2nd week attendees with someone.
 1. Repeat the steps in the section above.
-1. Elsewhere, on-boarding is going on.
+1. Elsewhere, on-boarding is going on. See [onboarding checklist](https://github.com/codeforboston/clean-slate/wiki/Onboarding-Checklist).
 1. New members arrive.
 
 Goodnight!
@@ -67,13 +67,7 @@ The detailed version is below.
 1. **Member bandwidth:** Check in with members to see how much time they'll have in the coming week.
 1. **2nd-week attendees:** Someone step aside and on-board 2nd-week attendees more thoroughly individually or in small groups (design separate from code). Check on questionnaires and document new questions (link to document to be added). Should also be someone new each time. Maybe worth having an understudy here too.
 1. **Rinse and repeat:** Each team repeats that ['Business'](#business) part of the agenda process for themselves.
-1. **On-boarding:** In a distant land, the first part of on-boarding happens.
-   1. Figure out their interests, talking about what they might be able to get out of the project.
-   1. Figure out who's for the data team and who's for the app team.
-   1. Get them on our tech (Slack and github). (Add links for tutorials.)
-   1. Let them know the project is pretty deep in. They may mostly be working with on-boarding material and observing today.
-   1. Hook them up with the important links. (Entry point and fist-to-five?)
-   1. There will be a link to proper on-boarding details in the future.
+1. **On-boarding:** See [onboarding checklist](https://github.com/codeforboston/clean-slate/wiki/Onboarding-Checklist).
 1. **New members:** New members will come in. This will be an interruption.
    1. See if there's a good point to pause current activity.
    1. Go around and say names. No one will remember, but we're being friendly humans.
