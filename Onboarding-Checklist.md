@@ -22,7 +22,7 @@ _We will try to answer what we’ve found that works, what dead ends we hit, and
    1. #clean-slate channel
    1. #clean-slate-app and/or #clean-slate-data channels
    1. Github - make sure they have an account and get added as collaborators to our repo
-1. Have them open links (we need to add the links in here)
+1. Have them open links
    1. For everyone:
       1. [Question asking doc](https://docs.google.com/document/d/1WJGJijM3Fts1RtnKGQSn0tZ82TL4nqU9VRAhhkXyi4Q/edit#)
       1. [Repo home page](https://github.com/codeforboston/clean-slate)
