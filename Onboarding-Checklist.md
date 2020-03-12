@@ -17,6 +17,7 @@ _We will try to answer what we’ve found that works, what dead ends we hit, and
       1. If you know where they might fit into the project, mention it.
       1. If not, say you'll talk with the group to see if there's a good fit.
       1. If you know it's not a good fit and know where else they can be directed, let them know about it. They can then decide whether to stay or go.
+   1. "You don't have to answer now, but we'd like to know what kind of bandwidth you have for this. Is it just Tuesday nights or also times during the week?"
 1. Connect them to our tools:
    1. Slack (they can click the link at codeforboston.org)
    1. #clean-slate channel
@@ -29,6 +30,11 @@ _We will try to answer what we’ve found that works, what dead ends we hit, and
       1. [Fist-to-five participation (not "voting") documentation](https://github.com/codeforboston/clean-slate/wiki/Making-Decisions)
    1. For app people:
       1. [App intro page](https://github.com/codeforboston/clean-slate/wiki/App-Team)
+1. Practice fist-to-5:
+   1. Have them read the fist-to-5 right then and there
+   1. "I propose we wrap up here and go back into the room. Fist-to-5."
+   1. All votes should be 4's or 5's.
+   1. "All you 4's agree that you will help implement this and all you 5's agree that you will help lead this, right?"
 1. "If you have any questions, write them in the new member questions doc and we'll see if we can address them at the next meeting."
 1. When you bring them into the room, see if folks are at a good point to pause and go around saying names.
 1. Show them where to sit for their team of interest.
