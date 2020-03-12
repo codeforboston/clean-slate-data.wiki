@@ -24,11 +24,11 @@ _We will try to answer what we’ve found that works, what dead ends we hit, and
    1. Github - make sure they have an account and get added as collaborators to our repo
 1. Have them open links (we need to add the links in here)
    1. For everyone:
-      1. Question asking doc
-      1. Repo home page
-      1. Fist-to-five participation (not "voting") documentation
+      1. [Question asking doc](https://docs.google.com/document/d/1WJGJijM3Fts1RtnKGQSn0tZ82TL4nqU9VRAhhkXyi4Q/edit#)
+      1. [Repo home page](https://github.com/codeforboston/clean-slate)
+      1. [Fist-to-five participation (not "voting") documentation](https://github.com/codeforboston/clean-slate/wiki/Making-Decisions)
    1. For app people:
-      1. App intro page (https://github.com/codeforboston/clean-slate/wiki/App-Team)
+      1. [App intro page](https://github.com/codeforboston/clean-slate/wiki/App-Team)
 1. "If you have any questions, write them in the new member questions doc and we'll see if we can address them at the next meeting."
 1. When you bring them into the room, see if folks are at a good point to pause and go around saying names.
 1. Show them where to sit for their team of interest.
