@@ -1,11 +1,6 @@
 ## Introduction
 
-Our current data efforts for the MA clean slate project are towards answering the following questions for our partners:
-
-* How many people (under age 21) eligible for expungement today?
-* How many people (under age 21) who are ineligible because they have a charge that is on the list of ineligible offenses (per section 100J)?
-* How many people (under age 21) who have only one offense on their record?
-* How many people (of any age) with marijuana possession charges?
+Our current data efforts for the MA clean slate project are towards answering the questions documented in this issue: https://github.com/codeforboston/clean-slate/issues/152
 
 ## Primary Data sets
 
