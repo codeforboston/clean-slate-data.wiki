@@ -19,16 +19,6 @@ We can still run a preliminary [analysis](https://github.com/codeforboston/clean
 
 Incident-based data by state, summary data with estimates, and data on specific topics like assaults on law enforcement officers, hate crime, or human trafficking are available for download in CSV files. Data is also available via the Crime Data API access to UCR data. The Uniform Crime Reporting (UCR) Program provided updated data for 2017 on September 24, 2018.
 
-### SRS
-
-### State proxy
-
-Can we use another state as a proxy for estimating the answers to the questions we are interested? If so, which state can we use? 
-
-In order to answer this question, we look at FBI crime statistics to compare the crime rates for relevant categories and create a distance metric between each state and Massachusetts. Based on this [analysis](https://github.com/codeforboston/clean-slate/blob/master/analyses/data-expungement/%5BAnalysis%5D%20State%20proxy%20comparison.ipynb), Pennsylvania offers the closest match in terms of similarities in crime rates. 
-
-The PA data can be found [here](https://ujsportal.pacourts.us/DocketSheets/CP.aspx) is actually charges and conviction data; so, this will not quite an apples to apples comparison to arrest data. 
-
 ## Other analyses / data work
 
 ### Mapping of the master crime list to NIBRS incident categories
