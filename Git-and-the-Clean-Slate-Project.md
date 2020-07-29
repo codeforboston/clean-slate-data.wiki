@@ -43,3 +43,13 @@ The following types of change will probably need review from the group:
 * Before adding top-level folders not defined in this proposal
 * Before editing the .gitignore in any way
 * Before file or folder deletion
+
+## Tools Guidelines
+
+* GitHub issues and project boards are for tracking and documenting progress on an issue
+* Slack is good for quick communication, but discussions should be summarized on a GitHub issue
+* Try to avoid the Google Drive
+  * MA Expungement Analysis contains active documents related to MA expungement analysis
+  * Old files are to be placed in the “deprecated files” folder to avoid confusion
+  * Ideally, any document that goes into Google Drive has a different long term home such as the GitHub Wiki for long term reference information or the repo for official data
+* Use the Wiki for team level documentation and long term reference material
