@@ -21,6 +21,12 @@ Incident-based data by state, summary data with estimates, and data on specific 
 ### Analysis of the homogeneity of the FBI categories in the master crime list
 Initial [analysis](https://github.com/bffcorianne/cfb_cleanslate_macrime/blob/master/master_crimes_list_analysis.md) of the master crime list by FBI category. 
 
+### Cleaning and joining master crime list data to MA prosecution data
+Massachusetts prosecution data cleaning (such as joining data and creating new columns) scripts can be found in the [notebooks](https://github.com/codeforboston/clean-slate/tree/master/analyses/notebooks) folder. Processed data in CSV format can be found in in the [data/processed](https://github.com/codeforboston/clean-slate/tree/master/data/processed) folder.  
+
+Currently, we are in the middle of identifying missing expungeability eligibilities for all of the unique charges that appear in the MA data from the Suffolk and Northwestern DA, and determining the minimal amount of information needed to deem a charge expungeable or not.  
+
+
 ## Other research topics
 
 The above datasets are limiting in our estimates due to the following questions that we may not have explicit data for. However, we maybe able to apply some simple overlays on the numbers we get above to arrive at a more precise estimate. The following are sorted in a manner to prioritize items that have a higher impact to the overall counts: 
