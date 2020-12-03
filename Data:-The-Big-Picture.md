@@ -14,7 +14,5 @@ The reason we can't just count the number of people with multiple criminal offen
 
 As such, we’re trying to use offense rates in other states as proxies for Massachusetts. This is what we're currently working on -- we’re finding that even identifying the best proxy is trickier than you might expect, because we want to get as close to Massachusetts’ laws, distribution of arrests, and demographics as possible.
 
-We're working now to identify what the best proxy might be, using a variety of statistical techniques in order to identify the state with offense rates most like Massachusetts for which we're able to obtain better records than in MA. We also want to make sure any state we pick is a reasonable match for Massachusetts' demographic profile, with crimes that map closely enough to ours.
-
 # What to Read Next
 Check out our [FAQ](https://github.com/codeforboston/clean-slate/wiki/FAQ) to learn more!
