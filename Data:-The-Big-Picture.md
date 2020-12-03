@@ -10,9 +10,7 @@ That's our driving goal for this branch of the Clean Slate project: to find out 
 
 # The Other Problem 
 
-The reason we can't just count the number of people with multiple criminal offenses in MA is that Massachusetts has fantastic privacy laws, which make it really hard to get a full list of everyone’s criminal records for the state. In order to get any records, in fact, we’d have to go down to courthouses and scan records ourselves, which doesn’t really scale to the level we’re hoping for.
-
-As such, we’re trying to use offense rates in other states as proxies for Massachusetts. This is what we're currently working on -- we’re finding that even identifying the best proxy is trickier than you might expect, because we want to get as close to Massachusetts’ laws, distribution of arrests, and demographics as possible.
+We have datasets from Suffolks, Middlesex county and Northwestern region of MA. The dataset we are working on has a lot of holes in pertinent information that we need to answer the questions that our partner (CFJJ) has tasked us to answer. 
 
 # What to Read Next
 Check out our [FAQ](https://github.com/codeforboston/clean-slate/wiki/FAQ) to learn more!
