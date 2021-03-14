@@ -23,7 +23,4 @@ For more information on the application side of things, see [how to get started]
 We are [Code for Boston](https://github.com/codeforboston), a group of civic hackers dedicated to improving civic life and social good in Greater Boston. Check out our other projects on GitHub or find out more about us on [our website](https://www.codeforboston.org/). For this project, we've partnered with [Citizens for Juvenile Justice](https://www.cfjj.org/) (CfJJ) as our primary stakeholder.
 
 # What to Read Next
-1. See how to [contribute](https://github.com/codeforboston/clean-slate/wiki/Contributing).
-1. Find out more about [the data side of the project](https://github.com/codeforboston/clean-slate/wiki/Data:-Expungement-Analysis).
-1. Find out more about [the app side of the project](https://github.com/codeforboston/clean-slate/wiki/App-Team).
-1. Check out our [FAQ](https://github.com/codeforboston/clean-slate/wiki/FAQ-&-Glossary)!
+*  Find out more about [our analysis of expungement eligibility](https://github.com/codeforboston/clean-slate/wiki/Data:-Expungement-Analysis).
