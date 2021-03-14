@@ -11,29 +11,11 @@ The CfB Clean Slate project uses Git and GitHub to share code and collaborate wi
 
 ## Repository Structure
 
-We have [decided](https://docs.google.com/document/d/1VQoCXcJNyfSx7eEVI7U4VrxPHAlIBWnIbJ2gFswa9Rc/edit#heading=h.rr7v9f7odu51) that the following repository structure makes sense for our project. Each bolded name represents a folder:
-
-* **data** (for all data files -- data files should not live in analyses subfolders)
-    * **raw** (the first data file we obtain)
-    * **cleaned** (a raw dataset that has been cleaned and scripts used in cleaning, which take raw data as inputs and return the output set)
-    * **processed** (the data file used for a specific analysis, post-wrangling)
-    * Data files must be documented in the correct folder’s README with source identified.
-* **analyses**
-    * **notebooks** (for single-file projects that don’t justify their own folder)
-    * This top-level folder should contain folders for each analysis, which (outside of the data and utils folder) should 
-      be mostly self-contained
-* **scrapers**
-    * This folder will contain subfolders for each data scraper we’ve used in this project, including those which will be 
-      folded in from other repos
-* **utils** (for code snippets and functions shared between scripts)
-* **docs** (for project-level documentation; documentation of code should be inside the script or the readme of the folder the script is in)
-    * **external_info** (for documentation gathered from external sources, including PDFs from advocacy groups and government agencies and links to relevant sources)
-
-https://github.com/CLSPhila/DocketScraperAPI
+A repository structure was decided upon, but was not followed well. We are in progress with revisions to the structure, and will update documentation when possible. 
 
 ## Pull Request Guidelines
 
-This repo has branch protection turned on, meaning that any commits will need at least one review from a collaborator before being allowed to be merged to master. Certain commits will also require group review by the Clean Slate team, following our five-finger consensus voting guidelines. In general, PRs are fine to be merged with only the one review if they:
+This repo currently has branch protection off, meaning that once a contributor is added by the project lead, review is not strictly required. However, we encourage code review and code checks to ensure accuracy and encourage learning. Certain commits will also require group review by the Clean Slate team, following our five-finger consensus voting guidelines. In general, PRs are fine to be merged with only the one review if they:
 
 * Are purely additive in nature (net-new documentation, new analysis folders, or scripts, for instance)
 * Change files that are clearly primarily developed or maintained by the contributor making the change
