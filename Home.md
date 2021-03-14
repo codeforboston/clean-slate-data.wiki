@@ -1,4 +1,5 @@
-Welcome to the Clean Slate project data branch GitHub repository! If you haven't heard of us before, check out our [project overview here](https://docs.google.com/document/d/1RgdgMR6-YVQt7zPbDtKI090_BOEG14Y2LO-jClBC1Kk/edit?usp=sharing)<!--This needs permission to be seen-->, and [other project documentation here](https://drive.google.com/drive/folders/1EiEt97817QzZNip9X5yrsXAdPCqUdF0M). 
+Welcome to the Clean Slate project data branch GitHub repository! 
+(For the "app team" -- working on an individual user-facing app to facilitate records sealing -- see this [Github repo.](https://github.com/codeforboston/clean-slate))
 
 # What's Wrong
 
@@ -13,12 +14,10 @@ We're looking to help provide advocates with information to share with legislato
 
 This repository (and wiki) primarily deal with our data work.
 
-### App Work: Change people's lives.
+### [App Work](https://github.com/codeforboston/clean-slate): Change people's lives.
 We're also working on developing applications to help people navigate the extremely complicated process of sealing or expunging (which are two different things) their records, helping make the 45,000-word law more understandable to those needing to navigate it.
 
 For more information on the application side of things, see [how to get started](https://github.com/codeforboston/clean-slate/wiki/App-Team).
-
-[The code for our juvenile sealing petition (form) lives here.](https://github.com/knod/docassemble-juvenilesealing)
 
 # Who We Are
 We are [Code for Boston](https://github.com/codeforboston), a group of civic hackers dedicated to improving civic life and social good in Greater Boston. Check out our other projects on GitHub or find out more about us on [our website](https://www.codeforboston.org/). For this project, we've partnered with [Citizens for Juvenile Justice](https://www.cfjj.org/) (CfJJ) as our primary stakeholder.
