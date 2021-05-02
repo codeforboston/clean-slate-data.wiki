@@ -32,6 +32,7 @@ We have estimated the number of individuals in each DA for which we have data wh
 Results from this analysis can be found in our [preliminary report](https://docs.google.com/document/d/1MfE2AsP9QtskDyAIJ4tbhAlX7lD6OV0biYzqtNscoB8/edit?usp=sharing])
 
 We are currently working on a revised set of questions based on new proposals for the crime bill.
+Notes on what questions we are trying to answer, and what set of eligibility criteria we are using, are on the [Estimating the number of individuals eligible for expungement](https://github.com/codeforboston/clean-slate-data/wiki/Estimating-the-number-of-individuals-eligible-for-expungement) page of this wiki.
 
 ## Mapping prosecution data to offense categories and expungement eligibility
 Each DA stores data slightly differently, and uses slightly different text descriptions of criminal charges/offenses. One would hope for an obvious mapping between prosecution data and offenses categories, as both boil down to violations of Massachusetts General Law, which can be referenced by Chapter, Section, and Paragraph. However, this does not uniquely identify all types of offenses. For example, within the same chapter, section, and paragraph, an offense may be committed with or without a weapon. This changes whether the offense is eligible for expungement.
@@ -58,3 +59,6 @@ Much of this work is better captured in our [Google Drive](https://drive.google.
 ## Open Tasks
 
 Please join a weekly hack night for the most up to date discussion of current priorities and tasks. These datasets are messy, and context is required to get analysis right. 
+
+# What to read next
+See this page to review how we are [estimating the number of individuals eligible for expungement](https://github.com/codeforboston/clean-slate-data/wiki/Estimating-the-number-of-individuals-eligible-for-expungement) 
